@@ -1,0 +1,259 @@
+{
+  "US500": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CME_ES1"
+      },
+      {
+        "type": "yahoo",
+        "code": "ES=F"
+      }
+    ]
+  },
+  "NAS100": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CME_NQ1"
+      },
+      {
+        "type": "yahoo",
+        "code": "NQ=F"
+      }
+    ]
+  },
+  "HK50": {
+    "providers": [
+      {
+        "type": "yahoo",
+        "code": "HSI=F"
+      }
+    ],
+    "note": "Prefer HKEX API; Yahoo fallback is futures continuous if available."
+  },
+  "JPN225": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/OSE_NK2251"
+      },
+      {
+        "type": "yahoo",
+        "code": "NK=F"
+      }
+    ]
+  },
+  "GER40": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/EUREX_FDAX1"
+      }
+    ]
+  },
+  "EUSTX50": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/EUREX_FESX1"
+      }
+    ]
+  },
+  "US30": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CBOT_YM1"
+      },
+      {
+        "type": "yahoo",
+        "code": "YM=F"
+      }
+    ]
+  },
+  "US2000": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CME_RTY1"
+      },
+      {
+        "type": "yahoo",
+        "code": "RTY=F"
+      }
+    ]
+  },
+  "XAUUSD": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/COMEX_GC1"
+      },
+      {
+        "type": "yahoo",
+        "code": "GC=F"
+      }
+    ]
+  },
+  "XAGUSD": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/COMEX_SI1"
+      },
+      {
+        "type": "yahoo",
+        "code": "SI=F"
+      }
+    ]
+  },
+  "COPPER": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/COMEX_HG1"
+      },
+      {
+        "type": "yahoo",
+        "code": "HG=F"
+      }
+    ]
+  },
+  "VIX": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CBOE_VX1"
+      },
+      {
+        "type": "yahoo",
+        "code": "VX=F"
+      }
+    ]
+  },
+  "SPOTCRUDE": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/NYMEX_CL1"
+      },
+      {
+        "type": "yahoo",
+        "code": "CL=F"
+      }
+    ]
+  },
+  "USDX": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/ICE_DX1"
+      },
+      {
+        "type": "yahoo",
+        "code": "DX-Y.NYB"
+      }
+    ]
+  },
+  "SOXX": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CME_SOX1"
+      }
+    ],
+    "note": "CME SOX (semi sector) as SOXX proxy."
+  },
+  "XPTUSD": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/NYMEX_PL1"
+      },
+      {
+        "type": "yahoo",
+        "code": "PL=F"
+      }
+    ]
+  },
+  "USTN10YR": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CBOT_TY1"
+      },
+      {
+        "type": "yahoo",
+        "code": "ZN=F"
+      }
+    ]
+  },
+  "USTN2YR": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CBOT_TU1"
+      },
+      {
+        "type": "yahoo",
+        "code": "ZT=F"
+      }
+    ]
+  },
+  "ETHUSD": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CME_ETH1"
+      },
+      {
+        "type": "yahoo",
+        "code": "ETH=F"
+      }
+    ]
+  },
+  "BTCUSD": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CME_BTC1"
+      },
+      {
+        "type": "yahoo",
+        "code": "BTC=F"
+      }
+    ]
+  },
+  "HKTECH": {
+    "providers": [
+      {
+        "type": "manual",
+        "code": "HKTECH"
+      }
+    ],
+    "note": "HKEX HSTECH futures; provide CSV under manual_data/HKTECH.csv"
+  },
+  "CN50": {
+    "providers": [
+      {
+        "type": "yahoo",
+        "code": "CN=F"
+      }
+    ],
+    "note": "SGX China A50 futures fallback on Yahoo tick CN=F if available"
+  },
+  "USDJPY": {
+    "providers": [
+      {
+        "type": "datalink",
+        "code": "CHRIS/CME_JY1"
+      },
+      {
+        "type": "yahoo",
+        "code": "6J=F"
+      }
+    ],
+    "note": "JPY futures as USDJPY proxy"
+  }
+}
